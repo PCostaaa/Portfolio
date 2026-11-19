@@ -158,11 +158,15 @@ const TRANSLATIONS = {
         "design.eyebrow": "Design UX/UI",
         "design.title": "Trabalhos de design",
         "design.intro":
-            "Casos de estudo em Figma — da investigação e moodboards a design systems e protótipos de alta fidelidade totalmente interligados.",
+            "Casos de estudo em Figma — da investigação e moodboards a design systems e protótipos de alta fidelidade totalmente interligados, alguns levados até código funcional.",
         "design.view": "Ver no Behance",
         "design.liveSite": "Ver site",
         "design.profile": "Ver perfil completo no Behance",
         "design.tag.branding": "Identidade de marca",
+        "design.nota.alt": "Catálogo de cursos da Nōta com pesquisa em destaque, filtros por categoria e cartões de cursos",
+        "design.nota.kind": "Plataforma de aprendizagem · Design e desenvolvimento",
+        "design.nota.desc":
+            "Plataforma de aprendizagem desenhada em Figma e desenvolvida de raiz em React: pesquisa e filtros de cursos, leitor de vídeo com navegação entre aulas, quizzes com pontuação, acompanhamento de progresso e certificados de conclusão.",
         "design.grndflr.alt": "Logótipo GRNDFLR ao lado de um telemóvel com a página inicial da loja",
         "design.grndflr.kind": "Marca e UI/UX · WordPress",
         "design.grndflr.desc":

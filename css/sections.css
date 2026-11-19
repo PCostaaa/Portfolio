@@ -599,6 +599,13 @@
     gap: 1.5rem;
 }
 
+/* Four case studies: a 2 × 2 grid from tablet width up */
+@media (min-width: 48em) {
+    .projects--design {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 /* Behance covers are 808×632 */
 .projects--design .project-card__img {
     aspect-ratio: 808 / 632;
