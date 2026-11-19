@@ -41,7 +41,7 @@ const TRANSLATIONS = {
         "nav.contact": "Contacto",
 
         // Hero
-        "hero.badge": "Web Developer na ActiveMedia",
+        "hero.badge": "Disponível para novas oportunidades",
         "hero.lead":
             "Levo ideias desde protótipos em Figma até código front-end pronto para produção, com WordPress, React, Next.js e Vue.js.",
         "hero.cta": "Ver projetos",
@@ -59,33 +59,36 @@ const TRANSLATIONS = {
         "about.title": "Sobre mim",
         "about.photoAlt": "Pedro Costa a sorrir, de t-shirt branca",
         "about.expTitle": "Experiência",
-        "about.expText": "Web Developer na ActiveMedia",
+        "about.expText": "Developer WordPress na ActiveMedia + 6 anos em telecomunicações",
         "about.eduTitle": "Formação",
-        "about.eduText": "Curso de Web Development + 5 certificações Udemy",
+        "about.eduText": "Curso de Web Development + 6 certificações Udemy",
         "about.langTitle": "Línguas",
         "about.langText": "Português (nativo), Inglês (C1)",
         "about.p1":
-            "Sou web developer com experiência profissional em WordPress e projetos em React, Next.js e Vue.js — da prototipagem em Figma até código front-end em produção. Dou importância aos pequenos detalhes que tornam uma interface clara, rápida e agradável de usar.",
+            "Sou web developer com experiência profissional em WordPress e projetos em React, Next.js e Vue.js, assegurando todo o fluxo desde a prototipagem em Figma até ao código front-end em produção. Dou importância aos pequenos detalhes que tornam uma interface clara, rápida e agradável de usar.",
         "about.p2":
-            "Antes de entrar no desenvolvimento web, passei quase seis anos como técnico de telecomunicações. Essa experiência deu-me a disciplina e a capacidade analítica que hoje aplico na resolução de problemas de código.",
+            "Antes de entrar no desenvolvimento web, passei quase seis anos em infraestruturas de telecomunicações. Essa experiência deu-me uma forte disciplina, rigor e visão analítica, que hoje aplico na resolução eficiente de problemas de código e na otimização de sistemas.",
 
         // Experience
         "exp.eyebrow": "O meu percurso",
         "exp.title": "Experiência",
         "exp.work": "Profissional",
-        "exp.job1.date": "jul 2026 — atual",
+        "exp.job1.date": "ago 2026 — out 2026",
+        "exp.job1.title": "Junior Developer (Freelancer)",
         "exp.job1.p1":
-            "Desenvolvimento de websites em WordPress: da implementação a partir de design em Figma à adaptação de templates para clientes.",
-        "exp.job1.p2": "Identificação e implementação de melhorias de UX/UI e estrutura em projetos existentes.",
+            "Desenvolvimento e manutenção integral de websites em WordPress: conversão de maquetes de Figma em blocos Gutenberg, criação de Custom Post Types e Taxonomias (ACF Pro) e desenvolvimento de child themes.",
+        "exp.job1.p2":
+            "Diagnóstico, refatoração de código e otimização de performance e estrutura (UX/UI) em projetos existentes de clientes.",
         "exp.job2.date": "nov 2024 — jun 2025",
         "exp.job2.title": "Pré-Oficial de Eletricista",
         "exp.job2.p1":
-            "Função exercida em paralelo com o Curso de Formação Profissional de Web Development, conciliando trabalho técnico prático com estudo a tempo inteiro.",
+            "Gestão eficaz de tempo, conciliando trabalho técnico prático no terreno com estudo intensivo a tempo inteiro.",
         "exp.job3.date": "dez 2018 — jul 2024",
         "exp.job3.title": "Técnico de Telecomunicações",
         "exp.job3.p1":
-            "Realização de diagnósticos técnicos, documentação e atendimento ao cliente em ambientes de alta pressão e prazos.",
-        "exp.job3.p2": "Gestão de prioridades de forma autónoma em sistemas de infraestrutura crítica.",
+            "Realização de diagnósticos técnicos avançados, documentação rigorosa e atendimento em ambientes de elevada pressão e prazos exigentes.",
+        "exp.job3.p2":
+            "Gestão autónoma de prioridades em infraestruturas críticas, com metodologias analíticas que hoje aplico diretamente à resolução de bugs e arquitetura de software.",
         "exp.education": "Formação e certificações",
         "exp.edu1.title": "Curso de Formação Profissional em Web Development",
         "exp.edu2.title": "Curso Técnico Profissional de Gestão de Equipamentos Informáticos",
@@ -98,6 +101,8 @@ const TRANSLATIONS = {
         "skills.responsive": "Design Responsivo e Mobile-First",
         "skills.tools": "Ferramentas e Práticas",
         "skills.agile": "Metodologias Agile",
+        "skills.ai": "IA",
+        "skills.aiAssisted": "Desenvolvimento assistido por IA",
 
         // Projects
         "projects.eyebrow": "Trabalho recente",
