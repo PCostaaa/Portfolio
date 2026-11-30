@@ -61,7 +61,7 @@ const TRANSLATIONS = {
         "about.expTitle": "Experiência",
         "about.expText": "Developer WordPress na ActiveMedia + 6 anos em telecomunicações",
         "about.eduTitle": "Formação",
-        "about.eduText": "Curso de Web Development + 6 certificações Udemy",
+        "about.eduText": "Curso de Web Development + 7 certificações Udemy",
         "about.langTitle": "Línguas",
         "about.langText": "Português (nativo), Inglês (C1)",
         "about.p1":
